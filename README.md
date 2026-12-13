@@ -1,12 +1,8 @@
-<img src="./assets/hero.svg" width="100%" alt="Karim Ahmed • STEM October, Egypt • Robotics, embedded systems and game development">
+# Hi, I’m Karim Ahmed
 
-I’m Karim, a student at **STEM 6th of October for Boys** in Egypt.
+I’m a web developer and a student at **STEM 6th of October for Boys** in Egypt. I work mostly with React and Node.js. A lot of what I build starts with something we need at school.
 
-<img src="./assets/discovery.svg" alt="" width="21" align="absmiddle"> **Research** · My team designed **[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)**, a soft robot inspired by the mudskipper fish, to study salt-affected farmland in the Nile Delta. My [crop suitability tool](https://github.com/koreem-ahmed/Terra-skiper/blob/main/script.js) checks seven soil measurements. We were named **[Earth Prize 2026 Scholars](https://www.theearthprize.org/scholars)**.
-
-<img src="./assets/community.svg" alt="" width="21" align="absmiddle"> **Leadership** · As vice president of our Computer Science Club, I mentor students and help run the Egyptian Olympiad in Computational Science. I’ve supervised competitors in person and built a way to [replay the standings](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js).
-
-<img src="./assets/maker.svg" alt="" width="21" align="absmiddle"> **Hardware design** · I wanted a keyboard I could carry between home and boarding school. My [design journal](https://github.com/koreem-ahmed/Koreem-board/blob/main/Journal.md) shows how I caught a fit problem in the 3D model and revised the case.
+As vice president of our Computer Science Club, I mentor students and help organize the Egyptian Olympiad in Computational Science (EOCS).
 
 ## Technical skills
 
@@ -20,34 +16,27 @@ I’m Karim, a student at **STEM 6th of October for Boys** in Egypt.
   <img src="./assets/tools.svg" width="410" alt="DESIGN &amp; DEVELOPMENT • KiCad, Onshape, Godot, VS Code, Git, GitHub">
 </p>
 
-## Selected projects
+## My top 5 projects
 
-<p align="center">
-  <a href="https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves"><img src="./assets/exomind.svg" width="410" alt="ExoMind Glove | I built a dashboard to plot finger movement and muscle signals from our glove prototype. | MicroPython   /   SQLite"></a>
-  <a href="https://github.com/koreem-ahmed/cards-slayer"><img src="./assets/cards-slayer.svg" width="410" alt="Cards Slayer | I wrote a generator that builds 15 floors of branching paths and keeps routes from crossing. | Godot   /   GDScript"></a>
-</p>
+### 1. [TerraSkipper](https://github.com/koreem-ahmed/Terra-skiper)
 
-<p align="center">
-  <a href="https://github.com/koreem-ahmed/Koreem-board"><img src="./assets/keyboard.svg" width="410" alt="Koreem-board | I designed a 75% keyboard, from the switch matrix to the case with a 6.5° slope. | KiCad   /   Onshape"></a>
-  <a href="https://github.com/koreem-ahmed/eocs-platform-final"><img src="./assets/eocs.svg" width="410" alt="EOCS Platform | I added a scoreboard that reconstructs past standings from submissions and reviews. | Node.js   /   MongoDB"></a>
-</p>
+My team designed a robot to measure soil conditions on salt-affected farms in Egypt’s Nile Delta. I built the web app that takes seven soil readings, ranks crops and explains why the top three match. Our team was named among the [Earth Prize 2026 Scholars](https://www.theearthprize.org/scholars).
 
-<p align="center">
-  <a href="https://github.com/koreem-ahmed/mad-racer"><img src="./assets/mad-racer.svg" width="410" alt="Mad Racer | I used three points on the track to help computer drivers slow down for tighter turns. | Godot   /   GDScript"></a>
-  <a href="https://github.com/koreem-ahmed/Gizmo-2.0"><img src="./assets/gizmo.svg" width="410" alt="Gizmo 2.0 | I designed the circuit board and case for a desk robot with audio and two moving arms. | ESP32-S3   /   KiCad"></a>
-</p>
+### 2. [EOCS Competition Platform](https://github.com/koreem-ahmed/eocs-platform-final)
 
-<details>
-<summary><strong>Explore the code and design files</strong></summary>
+On competition day, I supervised students in one of the classrooms. I also wrote the [scoreboard code](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in the contest.
 
-- **ExoMind Glove** · [Run the demo without hardware](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard) or inspect the [Pico firmware](https://github.com/koreem-ahmed/ExoTrack/blob/main/ExoMind_Gloves/pico/main.py).
-- **Cards Slayer** · See how [routes avoid crossing](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Map/map_generator.gd) and [enemies choose their next move](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Enemy/enemy_action_picker.gd).
-- **Koreem-board** · Browse the [PCB](https://github.com/koreem-ahmed/Koreem-board/tree/main/PCB), [case models](https://github.com/koreem-ahmed/Koreem-board/tree/main/CAD) and [CircuitPython keymap](https://github.com/koreem-ahmed/Koreem-board/blob/main/Production/main.py).
-- **EOCS** · Compare the [score calculations](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/reconciliation.js) with the [historical scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js).
-- **Mad Racer** · Follow the [corner radius calculation](https://github.com/koreem-ahmed/mad-racer/blob/main/scenes/Waypoint/WayPoint.gd) into the [computer driver’s speed controls](https://github.com/koreem-ahmed/mad-racer/blob/main/scenes/Cars/CpuCar.gd).
-- **Gizmo 2.0** · Inspect the [board and schematics](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/PCB) alongside the [mechanical assembly](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/CAD).
+### 3. [ExoMind Glove Dashboard](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)
 
-</details>
+I built a web dashboard for our rehabilitation glove prototype. It plots finger movement alongside muscle activity and saves sessions in SQLite. You can [try it with simulated data](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard) without connecting the glove.
+
+### 4. [STEM October Newspaper](https://github.com/koreem-ahmed/STEM-OCT-newspaper/tree/main/frontend/src)
+
+For the final project in our club’s web development track, we built a site for publishing and browsing newspaper issues. I worked on the publishing page in React and wrote the [API routes](https://github.com/koreem-ahmed/STEM-OCT-newspaper/blob/main/backend/routes/newspaper.route.js) for managing issues.
+
+### 5. [TelqAI](https://github.com/koreem-ahmed/Telqai_CSC/tree/master/src/components)
+
+I worked on the React and TypeScript site for our club’s AI program. I redesigned the homepage, updated the curriculum section and reworked the navigation menu for smaller screens.
 
 ## GitHub & Hackatime
 
