@@ -1,32 +1,59 @@
-# Karim Ahmed
+<img src="./assets/hero.svg" width="100%" alt="Karim Ahmed • STEM October, Egypt • Robotics, embedded systems and game development">
 
-I’m a student at STEM 6th of October for Boys in Egypt. I design electronics, build software for student competitions, and make games in Godot. Through my school’s Computer Science Club, I mentor students and help run the Egyptian Olympiad in Computational Science (EOCS).
+I’m Karim, a student at **STEM 6th of October for Boys** in Egypt.
 
-I designed [Koreem-board](https://github.com/koreem-ahmed/Koreem-board) because I wanted a mechanical keyboard small enough to carry between home and boarding school. On day eight, I found the circuit board didn’t fit the case in my 3D model. My [design journal](https://github.com/koreem-ahmed/Koreem-board/blob/main/Journal.md) shows how I corrected the dimensions and built a 6.5° slope into the case.
+<img src="./assets/discovery.svg" alt="" width="21" align="absmiddle"> **Research** · My team designed **[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)**, a soft robot inspired by the mudskipper fish, to study salt-affected farmland in the Nile Delta. My [crop suitability tool](https://github.com/koreem-ahmed/Terra-skiper/blob/main/script.js) checks seven soil measurements. We were named **[Earth Prize 2026 Scholars](https://www.theearthprize.org/scholars)**.
+
+<img src="./assets/community.svg" alt="" width="21" align="absmiddle"> **Leadership** · As vice president of our Computer Science Club, I mentor students and help run the Egyptian Olympiad in Computational Science. I’ve supervised competitors in person and built a way to [replay the standings](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js).
+
+<img src="./assets/maker.svg" alt="" width="21" align="absmiddle"> **Hardware design** · I wanted a keyboard I could carry between home and boarding school. My [design journal](https://github.com/koreem-ahmed/Koreem-board/blob/main/Journal.md) shows how I caught a fit problem in the 3D model and revised the case.
+
+## Technical skills
+
+<p align="center">
+  <img src="./assets/languages.svg" width="410" alt="LANGUAGES • Python, JavaScript, TypeScript, GDScript, C++, SQL">
+  <img src="./assets/web.svg" width="410" alt="WEB &amp; DATA • HTML, CSS, React, Node.js, Express, SQLite, MongoDB, Firebase">
+</p>
+
+<p align="center">
+  <img src="./assets/devices.svg" width="410" alt="EMBEDDED SYSTEMS • Raspberry Pi Pico, ESP32, Arduino, MicroPython, CircuitPython">
+  <img src="./assets/tools.svg" width="410" alt="DESIGN &amp; DEVELOPMENT • KiCad, Onshape, Godot, VS Code, Git, GitHub">
+</p>
 
 ## Selected projects
 
-| Project | My contribution |
-| --- | --- |
-| **[ExoMind Glove](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)** | I built a dashboard for our rehabilitation glove prototype. It shows finger movement and muscle activity on the same timeline. [Try it with simulated data](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard). |
-| **[Cards Slayer](https://github.com/koreem-ahmed/cards-slayer)** | My [map generator](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Map/map_generator.gd) creates branching paths across 15 floors and checks that they don’t cross. Enemies choose moves using rules and weighted probabilities. |
-| **[EOCS platform](https://github.com/koreem-ahmed/eocs-platform-final)** | I added a [historical scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) to our team’s platform. It reconstructs past standings from submissions and judges’ decisions. |
-| **[Mad Racer](https://github.com/koreem-ahmed/mad-racer)** | I used [three consecutive waypoints](https://github.com/koreem-ahmed/mad-racer/blob/main/scenes/Waypoint/WayPoint.gd) to estimate the radius of a bend so computer-controlled drivers slow down for tighter turns. |
-| **[Gizmo 2.0](https://github.com/koreem-ahmed/Gizmo-2.0)** | I designed the [circuit board](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/PCB) and [enclosure](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/CAD) for an ESP32-S3 desk robot with a microphone, speaker, and two moving arms. |
+<p align="center">
+  <a href="https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves"><img src="./assets/exomind.svg" width="410" alt="ExoMind Glove | I built a dashboard to plot finger movement and muscle signals from our glove prototype. | MicroPython   /   SQLite"></a>
+  <a href="https://github.com/koreem-ahmed/cards-slayer"><img src="./assets/cards-slayer.svg" width="410" alt="Cards Slayer | I wrote a generator that builds 15 floors of branching paths and keeps routes from crossing. | Godot   /   GDScript"></a>
+</p>
 
-## Robotics research
+<p align="center">
+  <a href="https://github.com/koreem-ahmed/Koreem-board"><img src="./assets/keyboard.svg" width="410" alt="Koreem-board | I designed a 75% keyboard, from the switch matrix to the case with a 6.5° slope. | KiCad   /   Onshape"></a>
+  <a href="https://github.com/koreem-ahmed/eocs-platform-final"><img src="./assets/eocs.svg" width="410" alt="EOCS Platform | I added a scoreboard that reconstructs past standings from submissions and reviews. | Node.js   /   MongoDB"></a>
+</p>
 
-My teammates and I designed **TerraSkipper**, a soft robot inspired by the mudskipper fish, to measure soil conditions on salt-affected farms in Egypt’s Nile Delta. I wrote a [crop suitability tool](https://github.com/koreem-ahmed/Terra-skiper/blob/main/script.js) that compares seven soil measurements with the preferred ranges for different crops. We were named [Earth Prize 2026 Scholars](https://www.theearthprize.org/scholars).
+<p align="center">
+  <a href="https://github.com/koreem-ahmed/mad-racer"><img src="./assets/mad-racer.svg" width="410" alt="Mad Racer | I used three points on the track to help computer drivers slow down for tighter turns. | Godot   /   GDScript"></a>
+  <a href="https://github.com/koreem-ahmed/Gizmo-2.0"><img src="./assets/gizmo.svg" width="410" alt="Gizmo 2.0 | I designed the circuit board and case for a desk robot with audio and two moving arms. | ESP32-S3   /   KiCad"></a>
+</p>
 
-## Languages and tools
+<details>
+<summary><strong>Explore the code and design files</strong></summary>
 
-- **Programming** · Python, JavaScript, TypeScript, GDScript, C++ and SQL
-- **Web and data** · HTML, CSS, React, Node.js, Express, SQLite, MongoDB and Firebase
-- **Embedded systems** · MicroPython, CircuitPython, Raspberry Pi Pico, ESP32 and Arduino
-- **Design and development** · KiCad, Onshape, Godot, VS Code, Git and GitHub
+- **ExoMind Glove** · [Run the demo without hardware](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard) or inspect the [Pico firmware](https://github.com/koreem-ahmed/ExoTrack/blob/main/ExoMind_Gloves/pico/main.py).
+- **Cards Slayer** · See how [routes avoid crossing](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Map/map_generator.gd) and [enemies choose their next move](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Enemy/enemy_action_picker.gd).
+- **Koreem-board** · Browse the [PCB](https://github.com/koreem-ahmed/Koreem-board/tree/main/PCB), [case models](https://github.com/koreem-ahmed/Koreem-board/tree/main/CAD) and [CircuitPython keymap](https://github.com/koreem-ahmed/Koreem-board/blob/main/Production/main.py).
+- **EOCS** · Compare the [score calculations](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/reconciliation.js) with the [historical scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js).
+- **Mad Racer** · Follow the [corner radius calculation](https://github.com/koreem-ahmed/mad-racer/blob/main/scenes/Waypoint/WayPoint.gd) into the [computer driver’s speed controls](https://github.com/koreem-ahmed/mad-racer/blob/main/scenes/Cars/CpuCar.gd).
+- **Gizmo 2.0** · Inspect the [board and schematics](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/PCB) alongside the [mechanical assembly](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/CAD).
 
----
+</details>
 
-**552 commits** across 42 public project repositories  
-**403 h 12 min** tracked in Hackatime, including **257 h 51 min** in the Coding category  
-<sub>All-time figures as of 13 December 2026.</sub>
+## GitHub & Hackatime
+
+<p align="center">
+  <img src="./assets/activity.svg" width="410" alt="552 commits across 42 public project repositories. Hackatime tracked 403 hours 12 minutes, including 257 hours 51 minutes of coding, through 13 December 2026.">
+  <img src="./assets/time.svg" width="410" alt="Hackatime by language • GDScript 107h 07m, HTML 56h 52m, CSS 50h 59m, JavaScript 25h 49m, JSX 19h 40m, Python 4h 30m.">
+</p>
+
+<sub>All-time totals through 13 December 2026. GitHub counts include my commits across all branches of my public project repositories. Coding time is part of the Hackatime total.</sub>

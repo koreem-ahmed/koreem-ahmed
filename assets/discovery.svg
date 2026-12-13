@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Research</title>
+<defs>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#090B17"/>
+<stop offset="1" stop-color="#101630"/>
+</linearGradient>
+<linearGradient id="porcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#FCFEFF"/>
+<stop offset="1" stop-color="#93AECA"/>
+</linearGradient>
+<linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#4A6687"/>
+<stop offset="1" stop-color="#1A334E"/>
+</linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#FFDD8A"/>
+<stop offset="1" stop-color="#FE914B"/>
+</linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#AFFFE4"/>
+<stop offset="1" stop-color="#13EED0"/>
+</linearGradient>
+<linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#1E3C56"/>
+<stop offset="1" stop-color="#051022"/>
+</linearGradient>
+<radialGradient id="aura">
+<stop stop-color="#35FFCA" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35FFCA" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="violet">
+<stop stop-color="#8D4AFF" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#8D4AFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shine">
+<stop stop-color="#1FFFD5" stop-opacity="0.49"/>
+<stop offset="1" stop-color="#1FFFD5" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#35FFCA"/>
+<stop offset="1" stop-color="#9C74FF"/>
+</linearGradient>
+<radialGradient id="light">
+<stop stop-color="#63ACFF" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#63ACFF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+<circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/>
+</pattern>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<path d="M22 0H0V22" fill="none" stroke="#A6D8FF" stroke-width=".8" opacity=".18"/>
+</pattern>
+<clipPath id="bounds">
+<rect x="0.5" y="0.5" width="27" height="27" rx="18" fill="white" stroke="none" stroke-width="1" />
+</clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="1" y="1" width="26" height="26" rx="8" fill="#10142A" stroke="#35FFCA" stroke-width="1.3" stroke-opacity=".72"/>
+<g transform="translate(14 14) rotate(0) scale(1)" >
+<path d="M-6 7Q-2 -2 5 -5M-2 1Q-7 0 -6 -5Q-2 -5 -2 1ZM0 -1Q-1 -9 8 -8Q9 0 0 -1ZM-3 4Q3 0 6 5Q0 9 -3 4Z" fill="none" stroke="#35FFCA" stroke-width="1.5" />
+</g>
+</g>
+</svg>

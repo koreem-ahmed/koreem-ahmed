@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="414" height="126" viewBox="0 0 414 126" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>EMBEDDED SYSTEMS • Raspberry Pi Pico, ESP32, Arduino, MicroPython, CircuitPython</title>
+<defs>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#090B17"/>
+<stop offset="1" stop-color="#101630"/>
+</linearGradient>
+<linearGradient id="porcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#FCFEFF"/>
+<stop offset="1" stop-color="#93AECA"/>
+</linearGradient>
+<linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#4A6687"/>
+<stop offset="1" stop-color="#1A334E"/>
+</linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#FFDD8A"/>
+<stop offset="1" stop-color="#FE914B"/>
+</linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#AFFFE4"/>
+<stop offset="1" stop-color="#13EED0"/>
+</linearGradient>
+<linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#1E3C56"/>
+<stop offset="1" stop-color="#051022"/>
+</linearGradient>
+<radialGradient id="aura">
+<stop stop-color="#35FFCA" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35FFCA" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="violet">
+<stop stop-color="#8D4AFF" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#8D4AFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shine">
+<stop stop-color="#1FFFD5" stop-opacity="0.49"/>
+<stop offset="1" stop-color="#1FFFD5" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#35FFCA"/>
+<stop offset="1" stop-color="#9C74FF"/>
+</linearGradient>
+<radialGradient id="light">
+<stop stop-color="#63ACFF" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#63ACFF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+<circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/>
+</pattern>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<path d="M22 0H0V22" fill="none" stroke="#A6D8FF" stroke-width=".8" opacity=".18"/>
+</pattern>
+<radialGradient id="bloom">
+<stop stop-color="#FFC157" stop-opacity="0.105"/>
+<stop offset="1" stop-color="#FFC157" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="bounds">
+<rect x="0.5" y="0.5" width="413" height="125" rx="18" fill="white" stroke="none" stroke-width="1" />
+</clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="414" height="126" rx="16" fill="#0C0E1B" stroke="none" stroke-width="1" />
+<circle cx="388" cy="-10" r="194" fill="url(#bloom)" stroke="none" stroke-width="1" />
+<rect x="295" y="0" width="119" height="54" rx="0" fill="url(#dots)" stroke="none" stroke-width="1" />
+<rect x="17" y="17" width="5" height="13" rx="2" fill="#FFC157" stroke="none" stroke-width="1" />
+<text x="32" y="28" fill="#FFC157" font-family="Consolas,Menlo,monospace" font-weight="600" font-size="12.6" text-anchor="start" letter-spacing="1.55" >EMBEDDED SYSTEMS</text>
+<rect x="17" y="41" width="155" height="30" rx="6" fill="#FF8CB8" stroke="#FF8CB8" stroke-width="0.9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(34 56) rotate(0) scale(0.87)" >
+<rect x="-6" y="-10" width="12" height="20" rx="2" fill="#FF8CB8" stroke="none" stroke-width="1" />
+<rect x="-3" y="-3" width="6" height="6" rx="1" fill="#081526" stroke="none" stroke-width="1" />
+<rect x="-3" y="-10" width="6" height="4" rx="0.7" fill="#F4F8FF" stroke="none" stroke-width="1" />
+<path d="M-8 -6h2M6 -6h2" fill="none" stroke="#FF8CB8" stroke-width="1.7" />
+<path d="M-8 -2.5h2M6 -2.5h2" fill="none" stroke="#FF8CB8" stroke-width="1.7" />
+<path d="M-8 1h2M6 1h2" fill="none" stroke="#FF8CB8" stroke-width="1.7" />
+<path d="M-8 4.5h2M6 4.5h2" fill="none" stroke="#FF8CB8" stroke-width="1.7" />
+<path d="M-8 8h2M6 8h2" fill="none" stroke="#FF8CB8" stroke-width="1.7" />
+</g>
+<text x="49" y="61" fill="#FF8CB8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13.6" text-anchor="start" letter-spacing="0.01" >Raspberry Pi Pico</text>
+<rect x="179" y="41" width="91" height="30" rx="6" fill="#FFC274" stroke="#FFC274" stroke-width="0.9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(196 56) rotate(0) scale(0.87)" >
+<rect x="-6" y="-6" width="12" height="12" rx="2" fill="none" stroke="#FFC274" stroke-width="1.7" />
+<g transform="rotate(0)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(90)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(180)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(270)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<rect x="-3" y="-3" width="6" height="6" rx="1" fill="#FFC274" stroke="none" stroke-width="1" />
+</g>
+<text x="211" y="61" fill="#FFC274" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13.6" text-anchor="start" letter-spacing="0.01" >ESP32</text>
+<rect x="277" y="41" width="102" height="30" rx="6" fill="#4CF3EB" stroke="#4CF3EB" stroke-width="0.9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(294 56) rotate(0) scale(0.87)" >
+<path d="M0 0C-7 -15 -16 5 -6 5Q-3 5 0 0C7 -15 16 5 6 5Q3 5 0 0ZM-8 0h4M4 0h4M6 -2v4" fill="none" stroke="#4CF3EB" stroke-width="1.65" />
+</g>
+<text x="309" y="61" fill="#4CF3EB" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13.6" text-anchor="start" letter-spacing="0.01" >Arduino</text>
+<rect x="17" y="78" width="139" height="30" rx="6" fill="#B0BCFF" stroke="#B0BCFF" stroke-width="0.9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(34 93) rotate(0) scale(0.87)" >
+<rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#B0BCFF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >μP</text>
+</g>
+<text x="49" y="98" fill="#B0BCFF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13.6" text-anchor="start" letter-spacing="0.01" >MicroPython</text>
+<rect x="163" y="78" width="146" height="30" rx="6" fill="#C8A4FF" stroke="#C8A4FF" stroke-width="0.9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(180 93) rotate(0) scale(0.87)" >
+<rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#C8A4FF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >CP</text>
+</g>
+<text x="195" y="98" fill="#C8A4FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13.6" text-anchor="start" letter-spacing="0.01" >CircuitPython</text>
+<rect x="0.75" y="0.75" width="412.5" height="124.5" rx="17" fill="none" stroke="#FFC157" stroke-width="1.4" stroke-opacity=".42"/>
+</g>
+</svg>

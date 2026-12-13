@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="414" height="188" viewBox="0 0 414 188" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Gizmo 2.0 | I designed the circuit board and case for a desk robot with audio and two moving arms. | ESP32-S3   /   KiCad</title>
+<defs>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#090B17"/>
+<stop offset="1" stop-color="#101630"/>
+</linearGradient>
+<linearGradient id="porcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#FCFEFF"/>
+<stop offset="1" stop-color="#93AECA"/>
+</linearGradient>
+<linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#4A6687"/>
+<stop offset="1" stop-color="#1A334E"/>
+</linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#FFDD8A"/>
+<stop offset="1" stop-color="#FE914B"/>
+</linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#AFFFE4"/>
+<stop offset="1" stop-color="#13EED0"/>
+</linearGradient>
+<linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#1E3C56"/>
+<stop offset="1" stop-color="#051022"/>
+</linearGradient>
+<radialGradient id="aura">
+<stop stop-color="#35FFCA" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35FFCA" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="violet">
+<stop stop-color="#8D4AFF" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#8D4AFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shine">
+<stop stop-color="#1FFFD5" stop-opacity="0.49"/>
+<stop offset="1" stop-color="#1FFFD5" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#35FFCA"/>
+<stop offset="1" stop-color="#9C74FF"/>
+</linearGradient>
+<radialGradient id="light">
+<stop stop-color="#63ACFF" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#63ACFF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+<circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/>
+</pattern>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<path d="M22 0H0V22" fill="none" stroke="#A6D8FF" stroke-width=".8" opacity=".18"/>
+</pattern>
+<radialGradient id="tint">
+<stop stop-color="#33E6FF" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#33E6FF" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="bounds">
+<rect x="0.5" y="0.5" width="413" height="187" rx="18" fill="white" stroke="none" stroke-width="1" />
+</clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="414" height="188" rx="17" fill="#0C0E1D" stroke="none" stroke-width="1" />
+<circle cx="348" cy="102" r="158" fill="url(#tint)" stroke="none" stroke-width="1" />
+<rect x="250" y="0" width="164" height="188" rx="0" fill="url(#dots)" stroke="none" stroke-width="1" />
+<circle cx="335" cy="98" r="67" fill="none" stroke="#33E6FF" stroke-width="0.9" stroke-opacity=".24"/>
+<circle cx="335" cy="98" r="59" fill="none" stroke="#33E6FF" stroke-width="0.7" stroke-dasharray="2 6" stroke-opacity=".45"/>
+<g transform="translate(334 96) rotate(0) scale(1)" >
+<g transform="translate(10 -7) rotate(0) scale(0.52)" >
+<path d="M-37 55 Q-67 64 -62 106 L-47 130 48 130 63 103 Q65 67 37 55Z" fill="url(#porcelain)" stroke="#081526" stroke-width="4" />
+<rect x="-23" y="46" width="46" height="21" rx="8" fill="url(#rim)" stroke="#081526" stroke-width="3" />
+<path d="M-47 74Q-40 64 -27 64Q-17 78 17 72L44 67V116L-41 119Z" fill="url(#porcelain)" stroke="none" stroke-width="1" />
+<path d="M-18 86h36l-5 11h-26Z" fill="url(#rim)" stroke="#081526" stroke-width="1.5" />
+<path d="M-10 91h20" fill="none" stroke="#35FFCA" stroke-width="3" />
+<path d="M-47 80 Q-90 82 -103 44" fill="none" stroke="#081526" stroke-width="27" />
+<path d="M-47 80 Q-90 82 -103 44" fill="none" stroke="url(#rim)" stroke-width="20" />
+<path d="M-61 74 Q-81 71 -91 59" fill="none" stroke="url(#porcelain)" stroke-width="23" />
+<circle cx="-65" cy="79" r="10" fill="#557391" stroke="#081526" stroke-width="3" />
+<circle cx="-65" cy="79" r="4" fill="#35FFCA" stroke="none" stroke-width="1" />
+<g transform="translate(-106 34) rotate(-20) scale(0.89)" >
+<rect x="-15" y="9" width="30" height="18" rx="6" fill="url(#rim)" stroke="#081526" stroke-width="3" />
+<g transform="translate(-16 -13) rotate(-13.6) scale(1)" >
+<rect x="-6" y="-22" width="13" height="30" rx="6" fill="url(#porcelain)" stroke="#081526" stroke-width="2.8" />
+<path d="M-4 -12h9" fill="none" stroke="#7394B0" stroke-width="2.5" />
+</g>
+<g transform="translate(0 -13) rotate(0) scale(1)" >
+<rect x="-6" y="-26" width="13" height="35" rx="6" fill="url(#porcelain)" stroke="#081526" stroke-width="2.8" />
+<path d="M-4 -12h9" fill="none" stroke="#7394B0" stroke-width="2.5" />
+</g>
+<g transform="translate(16 -13) rotate(13.6) scale(1)" >
+<rect x="-6" y="-22" width="13" height="30" rx="6" fill="url(#porcelain)" stroke="#081526" stroke-width="2.8" />
+<path d="M-4 -12h9" fill="none" stroke="#7394B0" stroke-width="2.5" />
+</g>
+<rect x="-20" y="-15" width="40" height="35" rx="13" fill="url(#porcelain)" stroke="#081526" stroke-width="3.2" />
+<g transform="translate(17 -1) rotate(38) scale(1)" >
+<rect x="-7" y="-16" width="14" height="27" rx="7" fill="url(#porcelain)" stroke="#081526" stroke-width="3" />
+</g>
+<circle cx="-2" cy="1" r="8" fill="#284663" stroke="none" stroke-width="1" />
+<circle cx="-2" cy="1" r="4" fill="#35FFCA" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(0 0) rotate(6) scale(1)" >
+<path d="M38 -48 L49 -75" fill="none" stroke="#081526" stroke-width="7" />
+<path d="M38 -48 L49 -75" fill="none" stroke="#A0BFDA" stroke-width="3" />
+<circle cx="50" cy="-77" r="11" fill="#081526" stroke="none" stroke-width="1" />
+<circle cx="50" cy="-77" r="7.6" fill="url(#amber)" stroke="none" stroke-width="1" />
+<circle cx="48" cy="-80" r="2.7" fill="#FFF1C1" stroke="none" stroke-width="1" />
+<g transform="translate(-77 3) rotate(0) scale(1)" >
+<rect x="-12" y="-23" width="25" height="47" rx="12" fill="url(#amber)" stroke="#081526" stroke-width="3.5" />
+<rect x="-5" y="-14" width="9" height="30" rx="4" fill="#994627" stroke="none" stroke-width="1" />
+<rect x="-4" y="-13" width="7" height="25" rx="3" fill="#FFBA61" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(77 3) rotate(0) scale(1)" >
+<rect x="-12" y="-23" width="25" height="47" rx="12" fill="url(#amber)" stroke="#081526" stroke-width="3.5" />
+<rect x="-5" y="-14" width="9" height="30" rx="4" fill="#994627" stroke="none" stroke-width="1" />
+<rect x="-4" y="-13" width="7" height="25" rx="3" fill="#FFBA61" stroke="none" stroke-width="1" />
+</g>
+<rect x="-76" y="-48" width="152" height="106" rx="42" fill="url(#rim)" stroke="#081526" stroke-width="4" />
+<rect x="-76" y="-54" width="152" height="104" rx="41" fill="url(#porcelain)" stroke="#081526" stroke-width="3.5" />
+<path d="M-65 -24Q-55 -50 -27 -50H29Q58 -50 65 -28 Q53 -42 30 -41H-27Q-49 -41 -65 -24Z" fill="#FFFFFF" stroke="none" stroke-width="1" />
+<rect x="-65" y="-38" width="130" height="80" rx="33" fill="#789AB5" stroke="none" stroke-width="1" />
+<rect x="-64" y="-36" width="127" height="75" rx="31" fill="url(#face)" stroke="#081526" stroke-width="3" />
+<path d="M-59 -6Q-56 -32 -32 -32H30Q42 -32 51 -23Q12 -22 -15 -8T-59 4Z" fill="#4792A9" stroke="none" stroke-width="0" opacity=".16"/>
+<path d="M-50 -20Q-44 -29 -32 -29H-11" fill="none" stroke="#99CEEB" stroke-width="2.8" opacity=".53"/>
+<g transform="translate(-28 -2) rotate(0) scale(1)" >
+<circle cx="0" cy="0" r="28" fill="url(#shine)" stroke="none" stroke-width="1" />
+<path d="M-10 5 Q0 -16 10 5" fill="none" stroke="#35FFCA" stroke-width="6" />
+<path d="M-5 19h10" fill="none" stroke="#FFC157" stroke-width="3" opacity=".7"/>
+</g>
+<g transform="translate(28 -2) rotate(0) scale(1)" >
+<circle cx="0" cy="0" r="28" fill="url(#shine)" stroke="none" stroke-width="1" />
+<path d="M-10 5 Q0 -16 10 5" fill="none" stroke="#35FFCA" stroke-width="6" />
+<path d="M-5 19h10" fill="none" stroke="#FFC157" stroke-width="3" opacity=".7"/>
+</g>
+<path d="M-7 12Q0 19 7 12" fill="none" stroke="#35FFCA" stroke-width="3.2" />
+<path d="M24 -45l2 -4" fill="none" stroke="#6F8FAB" stroke-width="2.2" />
+<path d="M30 -45l2 -4" fill="none" stroke="#6F8FAB" stroke-width="2.2" />
+<path d="M36 -45l2 -4" fill="none" stroke="#6F8FAB" stroke-width="2.2" />
+</g>
+<path d="M-142 -3l-8 -6M-128 -10l-2 -10M-150 10l-10 -1" fill="none" stroke="#FFC157" stroke-width="3" />
+<g transform="translate(65 82) rotate(-23) scale(1)" >
+<rect x="-15" y="-18" width="30" height="45" rx="15" fill="url(#porcelain)" stroke="#081526" stroke-width="3" />
+<rect x="-12" y="10" width="24" height="15" rx="7" fill="url(#rim)" stroke="#081526" stroke-width="2" />
+</g>
+</g>
+<g transform="translate(-48 -39) rotate(0) scale(0.8)" >
+<path d="M0 -10 Q1 -1 9 0 Q1 1 0 10 Q-1 1 -9 0 Q-1 -1 0 -10" fill="#F4F8FF" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(65 17) rotate(0) scale(0.86)" >
+<path d="M0 -10 Q1 -1 9 0 Q1 1 0 10 Q-1 1 -9 0 Q-1 -1 0 -10" fill="#35FFCA" stroke="none" stroke-width="1" />
+</g>
+</g>
+<rect x="20" y="21" width="7" height="7" rx="2" fill="#33E6FF" stroke="none" stroke-width="1" />
+<text x="35" y="29" fill="#33E6FF" font-family="Consolas,Menlo,monospace" font-weight="600" font-size="11.8" text-anchor="start" letter-spacing="1.25" >ROBOTICS</text>
+<text x="19" y="62" fill="#F4F8FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="25.5" text-anchor="start" letter-spacing="-0.8" >Gizmo 2.0</text>
+<text x="20" y="89" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >I designed the circuit board</text>
+<text x="20" y="108" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >and case for a desk robot with</text>
+<text x="20" y="127" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >audio and two moving arms.</text>
+<path d="M20 143H225" fill="none" stroke="#32435A" stroke-width="1" />
+<text x="20" y="166" fill="#33E6FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" text-anchor="start" letter-spacing="0.18" >ESP32-S3   /   KiCad</text>
+<g transform="translate(390 23) rotate(0) scale(1)" >
+<path d="M-5 5 5 -5M-4 -5H5V4" fill="none" stroke="#33E6FF" stroke-width="1.8" />
+</g>
+<rect x="0.75" y="0.75" width="412.5" height="186.5" rx="17" fill="none" stroke="#33E6FF" stroke-width="1.45" stroke-opacity=".56"/>
+</g>
+</svg>

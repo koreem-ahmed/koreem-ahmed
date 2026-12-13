@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="414" height="188" viewBox="0 0 414 188" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Mad Racer | I used three points on the track to help computer drivers slow down for tighter turns. | Godot   /   GDScript</title>
+<defs>
+<linearGradient id="midnight" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#090B17"/>
+<stop offset="1" stop-color="#101630"/>
+</linearGradient>
+<linearGradient id="porcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#FCFEFF"/>
+<stop offset="1" stop-color="#93AECA"/>
+</linearGradient>
+<linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop stop-color="#4A6687"/>
+<stop offset="1" stop-color="#1A334E"/>
+</linearGradient>
+<linearGradient id="amber" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#FFDD8A"/>
+<stop offset="1" stop-color="#FE914B"/>
+</linearGradient>
+<linearGradient id="aqua" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#AFFFE4"/>
+<stop offset="1" stop-color="#13EED0"/>
+</linearGradient>
+<linearGradient id="face" x1="0%" y1="0%" x2="0%" y2="100%">
+<stop stop-color="#1E3C56"/>
+<stop offset="1" stop-color="#051022"/>
+</linearGradient>
+<radialGradient id="aura">
+<stop stop-color="#35FFCA" stop-opacity="0.34"/>
+<stop offset="1" stop-color="#35FFCA" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="violet">
+<stop stop-color="#8D4AFF" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#8D4AFF" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="shine">
+<stop stop-color="#1FFFD5" stop-opacity="0.49"/>
+<stop offset="1" stop-color="#1FFFD5" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop stop-color="#35FFCA"/>
+<stop offset="1" stop-color="#9C74FF"/>
+</linearGradient>
+<radialGradient id="light">
+<stop stop-color="#63ACFF" stop-opacity="0.32"/>
+<stop offset="1" stop-color="#63ACFF" stop-opacity="0"/>
+</radialGradient>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+<circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/>
+</pattern>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+<path d="M22 0H0V22" fill="none" stroke="#A6D8FF" stroke-width=".8" opacity=".18"/>
+</pattern>
+<radialGradient id="tint">
+<stop stop-color="#FF6894" stop-opacity="0.25"/>
+<stop offset="1" stop-color="#FF6894" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="bounds">
+<rect x="0.5" y="0.5" width="413" height="187" rx="18" fill="white" stroke="none" stroke-width="1" />
+</clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect x="0" y="0" width="414" height="188" rx="17" fill="#0C0E1D" stroke="none" stroke-width="1" />
+<circle cx="348" cy="102" r="158" fill="url(#tint)" stroke="none" stroke-width="1" />
+<rect x="250" y="0" width="164" height="188" rx="0" fill="url(#dots)" stroke="none" stroke-width="1" />
+<circle cx="335" cy="98" r="67" fill="none" stroke="#FF6894" stroke-width="0.9" stroke-opacity=".24"/>
+<circle cx="335" cy="98" r="59" fill="none" stroke="#FF6894" stroke-width="0.7" stroke-dasharray="2 6" stroke-opacity=".45"/>
+<g transform="translate(334 96) rotate(0) scale(1)" >
+<g transform="translate(0 0) rotate(37) scale(1)" >
+<rect x="-47" y="-183" width="94" height="366" rx="0" fill="#31192C" stroke="none" stroke-width="1" />
+<g transform="translate(-45 -184) rotate(0) scale(1)" >
+<rect x="-3" y="0" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="16" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="32" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="48" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="64" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="80" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="96" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="112" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="128" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="144" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="160" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="176" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="192" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="208" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="224" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="240" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="256" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="272" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="288" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="304" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="320" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="336" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="352" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+</g>
+<g transform="translate(45 -184) rotate(0) scale(1)" >
+<rect x="-3" y="0" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="16" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="32" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="48" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="64" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="80" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="96" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="112" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="128" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="144" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="160" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="176" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="192" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="208" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="224" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="240" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="256" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="272" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="288" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="304" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="320" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+<rect x="-3" y="336" width="6" height="16" rx="0" fill="#DD5B6B" stroke="none" stroke-width="1" />
+<rect x="-3" y="352" width="6" height="16" rx="0" fill="#FFE3D6" stroke="none" stroke-width="1" />
+</g>
+<path d="M-32 -65v20M27 -92v36M30 58v25M-8 60v40M-23 65v20" fill="none" stroke="#E89AA1" stroke-width="1.8" opacity=".75"/>
+<g transform="translate(0 0) rotate(0) scale(1)" >
+<g transform="translate(-25 -24) rotate(0) scale(0.88)" >
+<rect x="-6" y="-13" width="12" height="26" rx="3" fill="#0B1325" stroke="#4A5B72" stroke-width="1.5" />
+<path d="M-3 -9V9M2 -9V9" fill="none" stroke="#26364E" stroke-width="1.5" />
+</g>
+<g transform="translate(-26 31) rotate(0) scale(1.06)" >
+<rect x="-6" y="-13" width="12" height="26" rx="3" fill="#0B1325" stroke="#4A5B72" stroke-width="1.5" />
+<path d="M-3 -9V9M2 -9V9" fill="none" stroke="#26364E" stroke-width="1.5" />
+</g>
+<path d="M-22 -28 -10 -18M-22 -19 -8 -22M-24 32 -13 30" fill="none" stroke="#7D93AC" stroke-width="2.6" />
+<path d="M-5 -23 -12 -9 -20 1 -18 19 -10 27 -6 43H0V-23Z" fill="#BD313E" stroke="#081526" stroke-width="2" />
+<path d="M-7 -20 -15 4 -14 16 -8 24 -3 -10Z" fill="#FF776B" stroke="none" stroke-width="1" />
+<path d="M-19 3 -11 4 -14 13 -18 10Z" fill="#FFEDD9" stroke="none" stroke-width="1" />
+</g>
+<g transform="scale(-1 1)" >
+<g transform="translate(-25 -24) rotate(0) scale(0.88)" >
+<rect x="-6" y="-13" width="12" height="26" rx="3" fill="#0B1325" stroke="#4A5B72" stroke-width="1.5" />
+<path d="M-3 -9V9M2 -9V9" fill="none" stroke="#26364E" stroke-width="1.5" />
+</g>
+<g transform="translate(-26 31) rotate(0) scale(1.06)" >
+<rect x="-6" y="-13" width="12" height="26" rx="3" fill="#0B1325" stroke="#4A5B72" stroke-width="1.5" />
+<path d="M-3 -9V9M2 -9V9" fill="none" stroke="#26364E" stroke-width="1.5" />
+</g>
+<path d="M-22 -28 -10 -18M-22 -19 -8 -22M-24 32 -13 30" fill="none" stroke="#7D93AC" stroke-width="2.6" />
+<path d="M-5 -23 -12 -9 -20 1 -18 19 -10 27 -6 43H0V-23Z" fill="#BD313E" stroke="#081526" stroke-width="2" />
+<path d="M-7 -20 -15 4 -14 16 -8 24 -3 -10Z" fill="#FF776B" stroke="none" stroke-width="1" />
+<path d="M-19 3 -11 4 -14 13 -18 10Z" fill="#FFEDD9" stroke="none" stroke-width="1" />
+</g>
+<path d="M-4 -54H4L8 -16 11 2 6 40H-6L-11 2 -8 -17Z" fill="#FF504B" stroke="#081526" stroke-width="2" />
+<path d="M0 -49V-10" fill="none" stroke="#FFF2D7" stroke-width="3" />
+<path d="M0 -9Q-10 -6 -7 8L0 20 7 8Q10 -6 0 -9Z" fill="#081526" stroke="#FFD089" stroke-width="1.7" />
+<circle cx="0" cy="4" r="5" fill="#FFD268" stroke="none" stroke-width="1" />
+<path d="M-4 3h8" fill="none" stroke="#23465E" stroke-width="2.5" />
+<rect x="-26" y="-54" width="52" height="8" rx="2" fill="#FF6B66" stroke="#081526" stroke-width="2" />
+<rect x="-25" y="42" width="50" height="12" rx="2" fill="#081526" stroke="#D4595C" stroke-width="1.5" />
+<path d="M-20 48H20" fill="none" stroke="#FFF0CC" stroke-width="3" />
+<path d="M-19 -50h8M11 -50h8" fill="none" stroke="#F4F8FF" stroke-width="2" />
+</g>
+</g>
+<rect x="20" y="21" width="7" height="7" rx="2" fill="#FF6894" stroke="none" stroke-width="1" />
+<text x="35" y="29" fill="#FF6894" font-family="Consolas,Menlo,monospace" font-weight="600" font-size="11.8" text-anchor="start" letter-spacing="1.25" >APPLIED MATH</text>
+<text x="19" y="62" fill="#F4F8FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="25.5" text-anchor="start" letter-spacing="-0.8" >Mad Racer</text>
+<text x="20" y="89" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >I used three points on the track</text>
+<text x="20" y="108" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >to help computer drivers slow</text>
+<text x="20" y="127" fill="#C6D2E3" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="450" font-size="14.1" text-anchor="start" letter-spacing="0" >down for tighter turns.</text>
+<path d="M20 143H225" fill="none" stroke="#32435A" stroke-width="1" />
+<text x="20" y="166" fill="#FF6894" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" text-anchor="start" letter-spacing="0.18" >Godot   /   GDScript</text>
+<g transform="translate(390 23) rotate(0) scale(1)" >
+<path d="M-5 5 5 -5M-4 -5H5V4" fill="none" stroke="#FF6894" stroke-width="1.8" />
+</g>
+<rect x="0.75" y="0.75" width="412.5" height="186.5" rx="17" fill="none" stroke="#FF6894" stroke-width="1.45" stroke-opacity=".56"/>
+</g>
+</svg>
