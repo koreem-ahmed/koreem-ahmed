@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="163" viewBox="0 0 414 163" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Design &amp; Deployment • Figma, VS Code, Git, GitHub, Docker, Vercel</title>
+<defs>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/></pattern>
+<radialGradient id="bloom"><stop stop-color="#8CBAFF" stop-opacity=".105"/><stop offset="1" stop-color="#8CBAFF" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect x=".5" y=".5" width="413" height="162" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="414" height="163" rx="16" fill="#0C0E1B"/><circle cx="388" cy="-10" r="194" fill="url(#bloom)"/>
+<rect x="295" width="119" height="54" fill="url(#dots)"/>
+<rect x="17" y="17" width="5" height="13" rx="2" fill="#8CBAFF"/>
+<text x="32" y="28" font-family="Consolas,Menlo,monospace" font-size="12.6" font-weight="600" letter-spacing="1.5" fill="#8CBAFF">DESIGN &amp; DEPLOYMENT</text>
+<text x="18" y="60" font-family="Consolas,Menlo,monospace" font-size="11.5" font-weight="600" letter-spacing="0.95" fill="#ABBBDB">TOOLS</text>
+<g transform="translate(121 41)">
+<rect width="95" height="30" rx="6" fill="#FF9FB8" stroke="#FF9FB8" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path fill="#F24E1E" d="M0 -10h-3.33a3.33 3.33 0 1 0 0 6.66H0Z"/><path fill="#FF8273" d="M0 -10h3.33a3.33 3.33 0 1 1 0 6.66H0Z"/><path fill="#AC7AFF" d="M0 -3.34h-3.33a3.33 3.33 0 1 0 0 6.67H0Z"/><circle cx="3.33" cy="0" r="3.33" fill="#2ECCFF"/><path fill="#19E5AC" d="M0 3.33h-3.33a3.33 3.33 0 1 0 3.33 3.34Z"/></g>
+<text x="32" y="20" text-anchor="start" fill="#FF9FB8" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Figma</text>
+</g>
+<g transform="translate(224 41)">
+<rect width="109" height="30" rx="6" fill="#5EBBFF" stroke="#5EBBFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M-10 -5 -7 -7 4 1 4 -1 -7 7 -10 5 5 -10 10 -8 10 8 5 10Z" fill="#5EBBFF" stroke="none" stroke-width="1" />
+<path d="M5 -10 10 -8V8L5 10Z" fill="#8FCAFF" stroke="none" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#5EBBFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">VS Code</text>
+</g>
+<text x="18" y="97" font-family="Consolas,Menlo,monospace" font-size="11.5" font-weight="600" letter-spacing="0.95" fill="#ABBBDB">VERSIONING</text>
+<g transform="translate(121 78)">
+<rect width="74" height="30" rx="6" fill="#FF8969" stroke="#FF8969" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M0 -10 10 0 0 10 -10 0Z" fill="#FF8969" stroke="none" stroke-width="1" />
+<path d="M-4 -6 5 3M0 -2v7" fill="none" stroke="#081526" stroke-width="1.35" />
+<circle cx="0" cy="-2" r="1.65" fill="#081526" stroke="none" stroke-width="1" />
+<circle cx="4" cy="2" r="1.65" fill="#081526" stroke="none" stroke-width="1" />
+<circle cx="0" cy="5" r="1.6" fill="#081526" stroke="none" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#FF8969" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Git</text>
+</g>
+<g transform="translate(203 78)">
+<rect width="103" height="30" rx="6" fill="#EFEFFF" stroke="#EFEFFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><circle cx="0" cy="0" r="9.6" fill="#F4F8FF" stroke="none" stroke-width="1" />
+<path d="M-6 -1 -6 -6 -3 -4Q0 -5 3 -4L6 -6V-1Q8 3 3 5L3 10H-3L-3 5Q-8 3 -6 -1Z" fill="#081526" stroke="none" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#EFEFFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">GitHub</text>
+</g>
+<text x="18" y="134" font-family="Consolas,Menlo,monospace" font-size="11.5" font-weight="600" letter-spacing="0.95" fill="#ABBBDB">DEPLOYMENT</text>
+<g transform="translate(121 115)">
+<rect width="102" height="30" rx="6" fill="#64BFFF" stroke="#64BFFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path fill="#51BAFF" d="M-10 0H4q2 0 3 -1q-2 -2 -1 -5q3 1 3.5 3.5q1.5 -.5 3 .5q-1 2 -4 2.5Q5 8 -2 8Q-9 8 -10 0Z"/><path d="M-9 -2h2m1 0h2m1 0h2m1 0h2m1 0h2M-6 -5h2m1 0h2m1 0h2m-2 -3h2" stroke="#51BAFF" stroke-width="2.2" stroke-linecap="butt"/><circle cx="-6" cy="3" r=".9" fill="#0A1A2A"/></g>
+<text x="32" y="20" text-anchor="start" fill="#64BFFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Docker</text>
+</g>
+<g transform="translate(231 115)">
+<rect width="95" height="30" rx="6" fill="#F1EEFF" stroke="#F1EEFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path fill="#F6F5FF" d="M0 -9L10 8H-10Z"/></g>
+<text x="32" y="20" text-anchor="start" fill="#F1EEFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Vercel</text>
+</g>
+<rect x=".75" y=".75" width="412.5" height="161.5" rx="17" fill="none" stroke="#8CBAFF" stroke-width="1.4" stroke-opacity=".42"/>
+</g>
+</svg>

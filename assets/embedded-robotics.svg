@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="163" viewBox="0 0 414 163" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Embedded Systems &amp; Robotics • MCUs, Servo control, I²C, C++, MicroPython, CircuitPython, Motion (IMU), ultrasonic distance, muscle activity (EMG) and soil sensors</title>
+<defs>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/></pattern>
+<radialGradient id="bloom"><stop stop-color="#FF92C2" stop-opacity=".105"/><stop offset="1" stop-color="#FF92C2" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect x=".5" y=".5" width="413" height="162" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="414" height="163" rx="16" fill="#0C0E1B"/><circle cx="388" cy="-10" r="194" fill="url(#bloom)"/>
+<rect x="295" width="119" height="54" fill="url(#dots)"/>
+<rect x="17" y="17" width="5" height="13" rx="2" fill="#FF92C2"/>
+<text x="32" y="28" font-family="Consolas,Menlo,monospace" font-size="12.6" font-weight="600" letter-spacing="1.5" fill="#FF92C2">EMBEDDED SYSTEMS &amp; ROBOTICS</text>
+<g transform="translate(17 41)">
+<rect width="92" height="30" rx="6" fill="#FFC274" stroke="#FFC274" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="none" stroke="#FFC274" stroke-width="1.7" />
+<g transform="rotate(0)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(90)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(180)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<g transform="rotate(270)" >
+<path d="M-4 -9v3M0 -9v3M4 -9v3" fill="none" stroke="#FFC274" stroke-width="1.5" />
+</g>
+<rect x="-3" y="-3" width="6" height="6" rx="1" fill="#FFC274" stroke="none" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#FFC274" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">MCUs</text>
+</g>
+<g transform="translate(117 41)">
+<rect width="143" height="30" rx="6" fill="#75D7FF" stroke="#75D7FF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><g stroke="#75D7FF" fill="none" stroke-width="1.7"><rect x="-8" y="-3" width="16" height="10" rx="2"/><path d="M-1 -3v-3M-8 -6H6M-4 2h3M4 0v4"/></g></g>
+<text x="32" y="20" text-anchor="start" fill="#75D7FF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Servo control</text>
+</g>
+<g transform="translate(268 41)">
+<rect width="72" height="30" rx="6" fill="#50E8C6" stroke="#50E8C6" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><g stroke="#50E8C6" fill="none" stroke-width="1.7"><path d="M-9 -4h18M-9 4h18M-5 -8v8M5 0v8M-7 -4l2 -2 2 2 -2 2zM3 4l2 -2 2 2 -2 2z"/></g></g>
+<text x="32" y="20" text-anchor="start" fill="#50E8C6" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">I²C</text>
+</g>
+<g transform="translate(17 78)">
+<rect width="74" height="30" rx="6" fill="#A8B7FF" stroke="#A8B7FF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M0 -10 8.6 -5V5L0 10 -8.6 5V-5Z" fill="none" stroke="#A8B7FF" stroke-width="1.7" />
+<text x="0" y="3" fill="#A8B7FF" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="8.6" text-anchor="middle" letter-spacing="-0.7" >C++</text></g>
+<text x="32" y="20" text-anchor="start" fill="#A8B7FF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">C++</text>
+</g>
+<g transform="translate(99 78)">
+<rect width="132" height="30" rx="6" fill="#B0BCFF" stroke="#B0BCFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#B0BCFF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >μP</text></g>
+<text x="32" y="20" text-anchor="start" fill="#B0BCFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">MicroPython</text>
+</g>
+<g transform="translate(239 78)">
+<rect width="140" height="30" rx="6" fill="#C8A4FF" stroke="#C8A4FF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#C8A4FF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >CP</text></g>
+<text x="32" y="20" text-anchor="start" fill="#C8A4FF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">CircuitPython</text>
+</g>
+<text x="18" y="134" font-family="Consolas,Menlo,monospace" font-size="11.8" font-weight="600" letter-spacing="1.15" fill="#FF92C2">SENSORS</text>
+<g transform="translate(93 115)">
+<rect width="68" height="30" rx="6" fill="#85F8C9" stroke="#85F8C9" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+
+<text x="34" y="20" text-anchor="middle" fill="#85F8C9" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Motion</text>
+</g>
+<g transform="translate(167 115)">
+<rect width="81" height="30" rx="6" fill="#7DD3FF" stroke="#7DD3FF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+
+<text x="40.5" y="20" text-anchor="middle" fill="#7DD3FF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Distance</text>
+</g>
+<g transform="translate(254 115)">
+<rect width="52" height="30" rx="6" fill="#FC9DD5" stroke="#FC9DD5" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+
+<text x="26" y="20" text-anchor="middle" fill="#FC9DD5" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">EMG</text>
+</g>
+<g transform="translate(312 115)">
+<rect width="46" height="30" rx="6" fill="#FFD58C" stroke="#FFD58C" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+
+<text x="23" y="20" text-anchor="middle" fill="#FFD58C" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Soil</text>
+</g>
+<rect x=".75" y=".75" width="412.5" height="161.5" rx="17" fill="none" stroke="#FF92C2" stroke-width="1.4" stroke-opacity=".42"/>
+</g>
+</svg>

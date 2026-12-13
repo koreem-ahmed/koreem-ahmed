@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="163" viewBox="0 0 414 163" stroke-linejoin="round" stroke-linecap="round" role="img">
+<title>Web Development • HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Firebase</title>
+<defs>
+<pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1" fill="#7EB0D4" opacity=".22"/></pattern>
+<radialGradient id="bloom"><stop stop-color="#39FFD0" stop-opacity=".105"/><stop offset="1" stop-color="#39FFD0" stop-opacity="0"/></radialGradient>
+<clipPath id="bounds"><rect x=".5" y=".5" width="413" height="162" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#bounds)">
+<rect width="414" height="163" rx="16" fill="#0C0E1B"/><circle cx="388" cy="-10" r="194" fill="url(#bloom)"/>
+<rect x="295" width="119" height="54" fill="url(#dots)"/>
+<rect x="17" y="17" width="5" height="13" rx="2" fill="#39FFD0"/>
+<text x="32" y="28" font-family="Consolas,Menlo,monospace" font-size="12.6" font-weight="600" letter-spacing="1.5" fill="#39FFD0">WEB DEVELOPMENT</text>
+<g transform="translate(17 41)">
+<rect width="78" height="30" rx="6" fill="#FF9675" stroke="#FF9675" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M-9 -9H9L7 7 0 10 -7 7Z" fill="#FF9675" stroke="none" stroke-width="1" />
+<text x="0" y="5" fill="#081526" font-family="Consolas,Menlo,monospace" font-weight="800" font-size="14" text-anchor="middle" letter-spacing="0" >5</text></g>
+<text x="32" y="20" text-anchor="start" fill="#FF9675" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">HTML</text>
+</g>
+<g transform="translate(101 41)">
+<rect width="66" height="30" rx="6" fill="#75BEFF" stroke="#75BEFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M-9 -9H9L7 7 0 10 -7 7Z" fill="#75BEFF" stroke="none" stroke-width="1" />
+<text x="0" y="5" fill="#081526" font-family="Consolas,Menlo,monospace" font-weight="800" font-size="14" text-anchor="middle" letter-spacing="0" >3</text></g>
+<text x="32" y="20" text-anchor="start" fill="#75BEFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">CSS</text>
+</g>
+<g transform="translate(173 41)">
+<rect width="108" height="30" rx="6" fill="#FFE364" stroke="#FFE364" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#FFE364" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >JS</text></g>
+<text x="32" y="20" text-anchor="start" fill="#FFE364" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">JavaScript</text>
+</g>
+<g transform="translate(287 41)">
+<rect width="109" height="30" rx="6" fill="#74AFFF" stroke="#74AFFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#74AFFF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >TS</text></g>
+<text x="32" y="20" text-anchor="start" fill="#74AFFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">TypeScript</text>
+</g>
+<g transform="translate(17 78)">
+<rect width="88" height="30" rx="6" fill="#57E6FF" stroke="#57E6FF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><circle cx="0" cy="0" r="2" fill="#57E6FF" stroke="none" stroke-width="1" />
+<g transform="rotate(0)" >
+<ellipse rx="10" ry="3.8" fill="none" stroke="#57E6FF" stroke-width="1.15"/>
+</g>
+<g transform="rotate(60)" >
+<ellipse rx="10" ry="3.8" fill="none" stroke="#57E6FF" stroke-width="1.15"/>
+</g>
+<g transform="rotate(120)" >
+<ellipse rx="10" ry="3.8" fill="none" stroke="#57E6FF" stroke-width="1.15"/>
+</g></g>
+<text x="32" y="20" text-anchor="start" fill="#57E6FF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">React</text>
+</g>
+<g transform="translate(113 78)">
+<rect width="100" height="30" rx="6" fill="#85F89F" stroke="#85F89F" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M0 -10 8.6 -5V5L0 10 -8.6 5V-5Z" fill="none" stroke="#85F89F" stroke-width="1.7" />
+<text x="0" y="4" fill="#85F89F" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="11.7" text-anchor="middle" letter-spacing="0" >N</text></g>
+<text x="32" y="20" text-anchor="start" fill="#85F89F" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Node.js</text>
+</g>
+<g transform="translate(221 78)">
+<rect width="105" height="30" rx="6" fill="#DECBFF" stroke="#DECBFF" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><rect x="-9" y="-9" width="18" height="18" rx="3.3" fill="#DECBFF" stroke="none" stroke-width="1" />
+<text x="0" y="4.1" fill="#081526" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="750" font-size="11" text-anchor="middle" letter-spacing="-0.45" >ex</text></g>
+<text x="32" y="20" text-anchor="start" fill="#DECBFF" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Express</text>
+</g>
+<g transform="translate(17 115)">
+<rect width="112" height="30" rx="6" fill="#64EFA5" stroke="#64EFA5" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M0 -11Q14 0 0 10Q-13 -1 0 -11" fill="#64EFA5" stroke="none" stroke-width="1" />
+<path d="M0 9V-5" fill="none" stroke="#155949" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#64EFA5" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">MongoDB</text>
+</g>
+<g transform="translate(137 115)">
+<rect width="102" height="30" rx="6" fill="#FFC864" stroke="#FFC864" stroke-width=".9" fill-opacity=".095" stroke-opacity=".46"/>
+<g transform="translate(17 15) scale(.88)"><path d="M-8 6 -5 -10 0 -4 3 -7 8 6 0 10Z" fill="#FFAE30" stroke="none" stroke-width="1" />
+<path d="M-8 6 7 -9 8 6 0 10Z" fill="#FFDB5B" stroke="none" stroke-width="1" />
+<path d="M-8 6 -1 -5 0 -3Z" fill="#FC6C30" stroke="none" stroke-width="1" /></g>
+<text x="32" y="20" text-anchor="start" fill="#FFC864" font-weight="600" font-size="13.6" font-family="Segoe UI,Helvetica,Arial,sans-serif">Firebase</text>
+</g>
+<rect x=".75" y=".75" width="412.5" height="161.5" rx="17" fill="none" stroke="#39FFD0" stroke-width="1.4" stroke-opacity=".42"/>
+</g>
+</svg>

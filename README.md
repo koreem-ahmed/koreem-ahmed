@@ -2,19 +2,23 @@
 
 I’m a web developer and a student at **STEM 6th of October for Boys** in Egypt. I work mostly with React and Node.js. A lot of what I build starts with something we need at school.
 
-As vice president of our Computer Science Club, I mentor students and help organize many Programs and competitions
-the Egyptian Olympiad in Computational Science (EOCS).
+As vice president of our Computer Science Club, I mentor students and help organize many programs and competitions, including the Egyptian Olympiad in Computational Science (EOCS).
 
 ## Technical skills
 
 <p align="center">
-  <img src="./assets/languages.svg" width="410" alt="LANGUAGES • Python, JavaScript, TypeScript, GDScript, C++, SQL">
-  <img src="./assets/web.svg" width="410" alt="WEB &amp; DATA • HTML, CSS, React, Node.js, Express, SQLite, MongoDB, Firebase">
+  <img src="./assets/web-dev.svg" width="410" alt="Web Development • HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Firebase">
+  <img src="./assets/game-dev.svg" width="410" alt="Game Development • Godot, GDScript, 2D physics, Procedural maps, Enemy AI, State machines, Animation">
 </p>
 
 <p align="center">
-  <img src="./assets/devices.svg" width="410" alt="EMBEDDED SYSTEMS • Raspberry Pi Pico, ESP32, Arduino, MicroPython, CircuitPython">
-  <img src="./assets/tools.svg" width="410" alt="DESIGN &amp; DEVELOPMENT • KiCad, Onshape, Godot, VS Code, Git, GitHub">
+  <img src="./assets/data-analysis.svg" width="410" alt="Data Analysis • Python, SQL, SQLite, Data visualization, Signal processing">
+  <img src="./assets/hardware-design.svg" width="410" alt="Hardware Design • Onshape, KiCad, 3D modeling, Schematics, PCB layout">
+</p>
+
+<p align="center">
+  <img src="./assets/embedded-robotics.svg" width="410" alt="Embedded Systems &amp; Robotics • MCUs, Servo control, I²C, C++, MicroPython, CircuitPython, Motion (IMU), ultrasonic distance, muscle activity (EMG) and soil sensors">
+  <img src="./assets/design-deployment.svg" width="410" alt="Design &amp; Deployment • Figma, VS Code, Git, GitHub, Docker, Vercel">
 </p>
 
 ## My top 5 projects
@@ -27,17 +31,17 @@ My team designed a robot to measure soil conditions on salt-affected farms in Eg
 
 On competition day, I supervised students in one of the classrooms. I also wrote the [scoreboard code](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in the contest.
 
-### 3. [ExoMind Glove Dashboard](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)
+### 3. [Cards Slayer](https://github.com/koreem-ahmed/cards-slayer)
 
-I built a web dashboard for our rehabilitation glove prototype. It plots finger movement alongside muscle activity and saves sessions in SQLite. You can [try it with simulated data](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard) without connecting the glove.
+I made this turn-based card game in Godot. I wrote a [map generator](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Map/map_generator.gd) that connects battles, shops and campfires in a different layout each run. You choose which path to take to the final boss.
 
-### 4. [STEM October Newspaper](https://github.com/koreem-ahmed/STEM-OCT-newspaper/tree/main/frontend/src)
+### 4. [Koreem Keyboard](https://github.com/koreem-ahmed/Koreem-board)
 
-For the final project in our club’s web development track, we built a site for publishing and browsing newspaper issues. I worked on the publishing page in React and wrote the [API routes](https://github.com/koreem-ahmed/STEM-OCT-newspaper/blob/main/backend/routes/newspaper.route.js) for managing issues.
+I wanted a keyboard I could carry between home and boarding school every week, so I went with a 75% layout. I designed the PCB in KiCad and modeled the case in Onshape with a 6.5° slope for a more comfortable typing angle. I kept a [build journal](https://github.com/koreem-ahmed/Koreem-board/blob/main/Journal.md) along the way.
 
-### 5. [TelqAI](https://github.com/koreem-ahmed/Telqai_CSC/tree/master/src/components)
+### 5. [EOCS Main Website](https://koreem-ahmed.github.io/eocs-clone/)
 
-I worked on the React and TypeScript site for our club’s AI program. I redesigned the homepage, updated the curriculum section and reworked the navigation menu for smaller screens.
+I designed the EOCS homepage with a timeline that walks students through all three rounds. One detail I like is the way the dots in the background move away from your cursor. [Source code](https://github.com/koreem-ahmed/eocs-clone)
 
 ## GitHub & Hackatime
 
