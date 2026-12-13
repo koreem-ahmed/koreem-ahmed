@@ -2,7 +2,8 @@
 
 I’m a web developer and a student at **STEM 6th of October for Boys** in Egypt. I work mostly with React and Node.js. A lot of what I build starts with something we need at school.
 
-As vice president of our Computer Science Club, I mentor students and help organize the Egyptian Olympiad in Computational Science (EOCS).
+As vice president of our Computer Science Club, I mentor students and help organize many Programs and competitions
+the Egyptian Olympiad in Computational Science (EOCS).
 
 ## Technical skills
 
