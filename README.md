@@ -1,53 +1,66 @@
-# Hi, I’m Karim Ahmed
+# Karim Ahmed
 
-I’m a web developer and a student at **STEM 6th of October for Boys** in Egypt. I work mostly with React and Node.js. A lot of what I build starts with something we need at school.
+I’m a Grade 12 student at STEM October in Egypt. I build full-stack web apps and design circuit boards.
 
-As vice president of our Computer Science Club, I mentor students and help organize many programs and competitions, including the Egyptian Olympiad in Computational Science (EOCS).
+### Now
 
-## Technical skills
+**[ExoMind](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)** · I’m testing the motion sensors for our rehabilitation glove with a Raspberry Pi Pico 2 W. I built a dashboard that plots finger movement alongside muscle activity. You can [try it with simulated readings](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard).
 
-<p align="center">
-  <img src="./assets/web-dev.svg" width="410" alt="Web Development • HTML, CSS, JavaScript, TypeScript, React, Node.js, Express, MongoDB, Firebase">
-  <img src="./assets/game-dev.svg" width="410" alt="Game Development • Godot, GDScript, 2D physics, Procedural maps, Enemy AI, State machines, Animation">
-</p>
+### Selected Work
 
-<p align="center">
-  <img src="./assets/data-analysis.svg" width="410" alt="Data Analysis • Python, SQL, SQLite, Data visualization, Signal processing">
-  <img src="./assets/hardware-design.svg" width="410" alt="Hardware Design • Onshape, KiCad, 3D modeling, Schematics, PCB layout">
-</p>
+**[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)** · Our team built a soft robot inspired by mudskippers to test soil on salt-affected farms in Egypt’s Nile Delta. As co-founder and technical lead, I wrote the firmware, trained a soil classifier and built the live dashboard. My [crop recommendation tool](https://github.com/koreem-ahmed/Terra-skiper) ranks 17 crops using seven soil readings.
 
-<p align="center">
-  <img src="./assets/embedded-robotics.svg" width="410" alt="Embedded Systems &amp; Robotics • MCUs, Servo control, I²C, C++, MicroPython, CircuitPython, Motion (IMU), ultrasonic distance, muscle activity (EMG) and soil sensors">
-  <img src="./assets/design-deployment.svg" width="410" alt="Design &amp; Deployment • Figma, VS Code, Git, GitHub, Docker, Vercel">
-</p>
+**EOCS** · I designed the [main website](https://koreem-ahmed.github.io/eocs-clone/) for the Egyptian Olympiad in Computational Science. For the [competition platform](https://github.com/koreem-ahmed/eocs-platform-final), I wrote the [scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in a round.
 
-## My top 5 projects
+**[IPhFL](https://github.com/menyawi356/secrets-of-pharaohs-fragments)** · A bilingual React and Firebase site for the International Pharaohs’ Fragments League. In the [story quiz](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/StoryQuiz.jsx), students solve physics problems as they follow four friends through ancient Thebes.
 
-### 1. [TerraSkipper](https://github.com/koreem-ahmed/Terra-skiper)
+**[Gizmo 2.0](https://github.com/koreem-ahmed/Gizmo-2.0)** · I’m building a desktop robot with an ESP32-S3 and a servo in each arm. I designed the circuit board and modeled the enclosure in Onshape.
 
-My team designed a robot to measure soil conditions on salt-affected farms in Egypt’s Nile Delta. I built the web app that takes seven soil readings, ranks crops and explains why the top three match. Our team was named among the [Earth Prize 2026 Scholars](https://www.theearthprize.org/scholars).
+**[STEM Computer Science Club](https://www.stemcsclub.org/)** · As vice president, I mentored students during a three-week boot camp. I also worked on the club website and redesigned the [sign-in page](https://github.com/stemcomputerscienceclub/STEM-CSC-Members-Platform/commit/d5bdc50a445ce60478b44b21dae2eef5a85bae0a) for members.
 
-### 2. [EOCS Competition Platform](https://github.com/koreem-ahmed/eocs-platform-final)
+### Experience
 
-On competition day, I supervised students in one of the classrooms. I also wrote the [scoreboard code](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in the contest.
+**EOCS 2026** · A year after competing, I returned as an organizer and examiner. I reviewed applications, supervised an exam room and helped run the judging platform.
 
-### 3. [Cards Slayer](https://github.com/koreem-ahmed/cards-slayer)
+**NASA Space Apps, 6th of October** · I co-led the technical team and coordinated 20 mentors who supported over 600 participants.
 
-I made this turn-based card game in Godot. I wrote a [map generator](https://github.com/koreem-ahmed/cards-slayer/blob/main/scenes/Map/map_generator.gd) that connects battles, shops and campfires in a different layout each run. You choose which path to take to the final boss.
+**YSJ** · I benchmarked quicksort and merge sort in C++ on arrays of up to a million elements. I plotted the timings and wrote the results section of our paper.
 
-### 4. [Koreem Keyboard](https://github.com/koreem-ahmed/Koreem-board)
+**STEM NOVA** · I co-led the technical team, taught sessions on computational biology and prepared Python lessons for other instructors.
 
-I wanted a keyboard I could carry between home and boarding school every week, so I went with a 75% layout. I designed the PCB in KiCad and modeled the case in Onshape with a 6.5° slope for a more comfortable typing angle. I kept a [build journal](https://github.com/koreem-ahmed/Koreem-board/blob/main/Journal.md) along the way.
+**Hack Club Haven Giza** · I led a game development hackathon for over 60 participants.
 
-### 5. [EOCS Main Website](https://koreem-ahmed.github.io/eocs-clone/)
+### Results
 
-I designed the EOCS homepage with a timeline that walks students through all three rounds. One detail I like is the way the dots in the background move away from your cursor. [Source code](https://github.com/koreem-ahmed/eocs-clone)
+- 1st nationally, Egyptian Olympiad in Computational Science 2025 · team award in a field of 800 participants
+- Scholar, The Earth Prize 2026 · TerraSkipper was one of 35 teams selected worldwide
+- 1st, IEEE CASS Egypt 2026 · high school track with TerraSkipper
+- 1st, Nile University Undergraduate Research Forum 2026 · Engineering and Applied Science, university track
+- 2nd nationally, Ignited Web Development 2026 · team lead
+- National qualifier, table tennis · advanced through district and governorate tournaments
 
-## GitHub & Hackatime
+### Stack
 
-<p align="center">
-  <img src="./assets/activity.svg" width="410" alt="552 commits across 42 public project repositories. Hackatime tracked 403 hours 12 minutes, including 257 hours 51 minutes of coding, through 13 December 2026.">
-  <img src="./assets/time.svg" width="410" alt="Hackatime by language • GDScript 107h 07m, HTML 56h 52m, CSS 50h 59m, JavaScript 25h 49m, JSX 19h 40m, Python 4h 30m.">
-</p>
+**MERN Stack and Web**
 
-<sub>All-time totals through 13 December 2026. GitHub counts include my commits across all branches of my public project repositories. Coding time is part of the Hackatime total.</sub>
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" height="22" alt="" align="middle">&nbsp;JavaScript&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" height="22" alt="" align="middle">&nbsp;HTML&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css/css-original.svg" height="22" alt="" align="middle">&nbsp;CSS&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" height="22" alt="" align="middle">&nbsp;React
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg" height="22" alt="" align="middle">&nbsp;Node.js&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/expressjs/expressjs.com/60496a3d53eeb344c04cbcad13f4ce168b16f1db/public/images/logos/logo-dark.svg"><img src="https://raw.githubusercontent.com/expressjs/expressjs.com/60496a3d53eeb344c04cbcad13f4ce168b16f1db/public/images/logos/logo-white.svg" height="22" alt="" align="middle"></picture>&nbsp;Express.js&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mongodb/mongodb-original.svg" height="22" alt="" align="middle">&nbsp;MongoDB&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/firebase.svg" height="22" alt="" align="middle">&nbsp;Firebase
+
+**Machine Learning**
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" height="22" alt="" align="middle">&nbsp;Python&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg" height="22" alt="" align="middle">&nbsp;NumPy&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.3/web/pandas/static/img/pandas_mark_white.svg"><img src="https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.3/web/pandas/static/img/pandas_mark.svg" height="22" alt="" align="middle"></picture>&nbsp;pandas&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tensorflow/tensorflow-original.svg" height="22" alt="" align="middle">&nbsp;TensorFlow
+
+**Hardware**
+
+<img src="https://raw.githubusercontent.com/KiCad/kicad-source-mirror/a265513b01afff8afe3b5465586e4610131fec72/resources/linux/icons/hicolor/64x64/apps/kicad.png" height="22" alt="" align="middle">&nbsp;KiCad&nbsp;&nbsp;&nbsp;
+<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/onshape.svg" height="22" alt="" align="middle">&nbsp;Onshape
