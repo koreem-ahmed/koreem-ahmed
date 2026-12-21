@@ -10,9 +10,9 @@ I’m a Grade 12 student at STEM October in Egypt. I build full-stack web apps a
 
 **[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)** · Our team built a soft robot inspired by mudskippers to test soil on salt-affected farms in Egypt’s Nile Delta. As co-founder and technical lead, I wrote the firmware, trained a soil classifier and built the live dashboard. My [crop recommendation tool](https://github.com/koreem-ahmed/Terra-skiper) ranks 17 crops using seven soil readings.
 
-**EOCS** · I designed the [main website](https://koreem-ahmed.github.io/eocs-clone/) for the Egyptian Olympiad in Computational Science. For the [competition platform](https://github.com/koreem-ahmed/eocs-platform-final), I wrote the [scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in a round.
+**[EOCS](https://www.eocs.net/)** · I designed the main website for the Egyptian Olympiad in Computational Science. For the [competition platform](https://github.com/koreem-ahmed/eocs-platform-final), I wrote the [scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in a round.
 
-**[IPhFL](https://github.com/menyawi356/secrets-of-pharaohs-fragments)** · A bilingual React and Firebase site for the International Pharaohs’ Fragments League. In the [story quiz](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/StoryQuiz.jsx), students solve physics problems as they follow four friends through ancient Thebes.
+**[IPhFL](https://iphfl.vercel.app/)** · A bilingual React and Firebase site for the International Pharaohs’ Fragments League. In the [story quiz](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/StoryQuiz.jsx), students solve physics problems as they follow four friends through ancient Thebes.
 
 **[Gizmo 2.0](https://github.com/koreem-ahmed/Gizmo-2.0)** · I’m building a desktop robot with an ESP32-S3 and a servo in each arm. I designed the circuit board and modeled the enclosure in Onshape.
 
