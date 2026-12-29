@@ -2,67 +2,60 @@
 
 I’m a Grade 12 student at STEM High School for Boys in 6th of October, Egypt. I write firmware for robots, design circuit boards and build web apps.
 
-### Now
+## Selected projects
 
-**[ExoMind](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)** · I’m testing the motion sensors for our rehabilitation glove with a Raspberry Pi Pico 2 W. I built a dashboard that plots finger movement alongside muscle activity. You can [try it with simulated readings](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard).
+**[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)**
 
-### Selected Work
+Three classmates and I built a soft robot to measure soil conditions on salt-affected farms in Egypt’s Nile Delta. We took inspiration from the way mudskippers move through mud. As co-founder and technical lead, I wrote the ESP32-S3 firmware, trained a soil classifier and built a dashboard for live sensor readings.
 
-**[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)** · Our team built a soft robot inspired by mudskippers to test soil on salt-affected farms in Egypt’s Nile Delta. As co-founder and technical lead, I wrote the firmware, trained a soil classifier and built the live dashboard. My [crop recommendation tool](https://github.com/koreem-ahmed/Terra-skiper) ranks 17 crops using seven soil readings. [Mongabay](https://news.mongabay.com/2026/05/egyptian-teens-use-robots-for-smarter-and-more-responsive-way-to-protect-earth/amp/) and CGTN Egypt covered our work.
+I also built a [crop comparison tool](https://github.com/koreem-ahmed/Terra-skiper). It compares seven readings against the ranges for 17 crops and shows the three closest matches. You can see how it works in the [scoring function](https://github.com/koreem-ahmed/Terra-skiper/blob/main/script.js) and the [crop data](https://github.com/koreem-ahmed/Terra-skiper/blob/main/data.json).
 
-**[EOCS](https://www.eocs.net/)** · I designed the main website for the Egyptian Olympiad in Computational Science. For the [competition platform](https://github.com/koreem-ahmed/eocs-platform-final), I wrote the [scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in a round.
+TerraSkipper was the only Egyptian team among the [35 Earth Prize Scholar teams in 2026](https://theearthprize.pr.co/264136-the-earth-prize-2026-meet-this-year-s-35-top-teenage-teams-and-their-eco-solutions/). [Mongabay](https://news.mongabay.com/2026/05/egyptian-teens-use-robots-for-smarter-and-more-responsive-way-to-protect-earth/amp/) covered the project, and I spoke with [Dialogue Earth](https://dialogue.earth/en/climate/they-are-still-in-school-but-they-are-already-designing-environmental-solutions/) and CGTN Egypt about our work.
 
-**[IPhFL](https://iphfl.vercel.app/)** · A bilingual React and Firebase site for the International Pharaohs’ Fragments League. In the [story quiz](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/StoryQuiz.jsx), students solve physics problems as they follow four friends through ancient Thebes.
+**[Egyptian Olympiad in Computational Science](https://www.eocs.net/)**
 
-**[Gizmo 2.0](https://github.com/koreem-ahmed/Gizmo-2.0)** · I’m building a desktop robot with an ESP32-S3 and a servo in each arm. I designed the circuit board and modeled the enclosure in Onshape.
+My team won first place in the 2025 national final. In 2026 I returned as an organizer and examiner. I reviewed applications for a competition with over 1,600 applicants, contacted students and supervised an exam room. I also designed the main website and helped run the judging platform.
 
-**[STEM Computer Science Club](https://www.stemcsclub.org/)** · As vice president, I mentored students during a three-week boot camp. I also worked on the club website and redesigned the [sign-in page](https://github.com/stemcomputerscienceclub/STEM-CSC-Members-Platform/commit/d5bdc50a445ce60478b44b21dae2eef5a85bae0a) for members.
+I wrote the [historical scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) for the competition platform. Organizers can pick a time during a round and see where each team stood then.
 
-### Experience
+**[ExoMind](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves)**
 
-**EOCS 2026** · A year after my team won, I returned as an organizer and classroom examiner for an edition with over 1,600 participants. I reviewed applications, contacted students, supervised an exam room and helped run the live website and judging platform.
+I’m testing the sensors on our prototype rehabilitation glove with a Raspberry Pi Pico 2 W. I built a dashboard that plots each finger’s movement alongside muscle activity and saves sessions locally in SQLite. You can [try it with simulated readings](https://github.com/koreem-ahmed/ExoTrack/tree/main/ExoMind_Gloves#open-the-dashboard) without a glove.
 
-**NASA Space Apps, 6th of October** · I co-led the technical team, worked on the judging platform and coordinated 20 mentors who supported over 600 participants online and in person.
+**[Gizmo 2.0](https://github.com/koreem-ahmed/Gizmo-2.0)**
 
-**Youth Science Journal** · I benchmarked quicksort and merge sort in C++ on arrays of up to a million elements. I plotted the timings and wrote the results section of our paper.
+I’m building a desktop robot with an ESP32-S3 and a servo in each arm. I designed the [circuit board](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/PCB) in KiCad and modeled the [enclosure](https://github.com/koreem-ahmed/Gizmo-2.0/tree/main/CAD) in Onshape.
 
-**STEM NOVA** · I co-led the technical team, taught sessions on computational biology and prepared Python lessons for other instructors.
+**[International Pharaohs’ Fragments League](https://github.com/menyawi356/secrets-of-pharaohs-fragments/tree/main/src/pages)**
 
-**TelqAI** · Through the Computer Science Club, I helped organize three AI automation cohorts that reached over 300 participants across four countries.
+I built the [homepage](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/Home.jsx) and three other pages for this bilingual React and Firebase site. In the [story quiz](https://github.com/menyawi356/secrets-of-pharaohs-fragments/blob/main/src/pages/StoryQuiz.jsx), students solve physics problems on a journey through ancient Thebes. [Visit the league website](https://iphfl.vercel.app/).
 
-**Hack Club Haven Giza** · I co-organized a local hackathon that introduced participants to game jams and the basics of game development.
+## Teaching and organizing
 
-### Results
+- **[STEM Computer Science Club](https://www.stemcsclub.org/)** · As vice president, I mentored students in web development through the club’s in-person chapter and a three-week boot camp. I also redesigned the [member sign-in page](https://github.com/stemcomputerscienceclub/STEM-CSC-Members-Platform/commit/d5bdc50a445ce60478b44b21dae2eef5a85bae0a).
+- **NASA Space Apps, 6th of October** · I co-led the technical team and helped run the judging platform. I coordinated 20 mentors who supported 600 participants.
+- **[TelqAI](https://telqai.stemcsclub.org/)** · I helped organize three AI automation cohorts for 359 participants in four Arab countries.
+- **STEM NOVA** · I co-led the technical team, taught computational biology and prepared Python and data science lessons for instructors.
+- **Hack Club Haven Giza** · I co-organized a game development hackathon for over 130 students.
 
-- 1st nationally, Egyptian Olympiad in Computational Science 2025 · team award
-- [The Earth Prize 2026 Scholar](https://www.theearthprize.org/scholars) · Our TerraSkipper team ranked first in Egypt and among the top three in Africa.
-- 1st nationally, IEEE Circuits and Systems Society Student Design Competition 2026 · High school track, TerraSkipper
-- 1st, Nile University Undergraduate Research Forum 2026 · College-level engineering track, TerraSkipper. The forum featured over 800 projects.
-- 2nd nationally, Ignited Web Development 2026 · team lead
-- National qualifier, table tennis · advanced through district and governorate tournaments
+## Research
 
-### Stack
+**Youth Science Journal** · I compared two quicksort variants with merge sort in C++ on arrays of up to one million elements. In our tests, randomized quicksort took 55% less time than merge sort on one million random values. Merge sort was faster on reverse-sorted inputs of the same size. I created the figures and wrote the results section.
 
-**MERN Stack and Web**
+## Awards and activities
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" height="22" alt="" align="middle">&nbsp;JavaScript&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" height="22" alt="" align="middle">&nbsp;HTML&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css/css-original.svg" height="22" alt="" align="middle">&nbsp;CSS&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" height="22" alt="" align="middle">&nbsp;React
+- First place in Egypt’s high school track, IEEE CASS Student Design Competition 2026, with TerraSkipper
+- First place in the [Engineering & Applied Sciences track](https://ugrf.nu.edu.eg/22nd-UGRF), Nile University Undergraduate Research Forum 2026, with TerraSkipper
+- Second place nationally as team lead, Ignited Web Development Competition 2026
+- National qualifier in table tennis after district and governorate tournaments
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg" height="22" alt="" align="middle">&nbsp;Node.js&nbsp;&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/expressjs/expressjs.com/60496a3d53eeb344c04cbcad13f4ce168b16f1db/public/images/logos/logo-dark.svg"><img src="https://raw.githubusercontent.com/expressjs/expressjs.com/60496a3d53eeb344c04cbcad13f4ce168b16f1db/public/images/logos/logo-white.svg" height="22" alt="" align="middle"></picture>&nbsp;Express.js&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mongodb/mongodb-original.svg" height="22" alt="" align="middle">&nbsp;MongoDB&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/firebase.svg" height="22" alt="" align="middle">&nbsp;Firebase
+## More builds
 
-**Machine Learning**
+- [Koreem-board](https://github.com/koreem-ahmed/Koreem-board) · I designed a 75% keyboard around a Raspberry Pi Pico, with a custom PCB, two OLED displays and a 6.5° case angle.
+- [Mad Racer](https://github.com/koreem-ahmed/mad-racer) · I built a top-down arcade racer in Godot. Each computer driver follows the same track but takes a slightly different line through the corners.
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" height="22" alt="" align="middle">&nbsp;Python&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg" height="22" alt="" align="middle">&nbsp;NumPy&nbsp;&nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.3/web/pandas/static/img/pandas_mark_white.svg"><img src="https://raw.githubusercontent.com/pandas-dev/pandas/v2.3.3/web/pandas/static/img/pandas_mark.svg" height="22" alt="" align="middle"></picture>&nbsp;pandas&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tensorflow/tensorflow-original.svg" height="22" alt="" align="middle">&nbsp;TensorFlow
+## Tools I use
 
-**Hardware**
-
-<img src="https://raw.githubusercontent.com/KiCad/kicad-source-mirror/a265513b01afff8afe3b5465586e4610131fec72/resources/linux/icons/hicolor/64x64/apps/kicad.png" height="22" alt="" align="middle">&nbsp;KiCad&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/a3b1928ca23eb004d33577c7473474aeb0d58bef/svg/onshape.svg" height="22" alt="" align="middle">&nbsp;Onshape
+- **Robotics** · ESP32-S3, Raspberry Pi Pico 2 W, KiCad, Onshape, MQTT
+- **Programming and data** · C++, Python, JavaScript, NumPy, pandas, TensorFlow
+- **Web development** · React, Node.js, Express.js, MongoDB, Firebase, SQLite
