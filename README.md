@@ -1,6 +1,6 @@
 # Karim Ahmed
 
-I’m a Grade 12 student at STEM October in Egypt. I build full-stack web apps and design circuit boards.
+I’m a Grade 12 student at STEM High School for Boys in 6th of October, Egypt. I write firmware for robots, design circuit boards and build web apps.
 
 ### Now
 
@@ -8,7 +8,7 @@ I’m a Grade 12 student at STEM October in Egypt. I build full-stack web apps a
 
 ### Selected Work
 
-**[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)** · Our team built a soft robot inspired by mudskippers to test soil on salt-affected farms in Egypt’s Nile Delta. As co-founder and technical lead, I wrote the firmware, trained a soil classifier and built the live dashboard. My [crop recommendation tool](https://github.com/koreem-ahmed/Terra-skiper) ranks 17 crops using seven soil readings.
+**[TerraSkipper](https://github.com/Terraskipper-eg/Terraskipper-eg)** · Our team built a soft robot inspired by mudskippers to test soil on salt-affected farms in Egypt’s Nile Delta. As co-founder and technical lead, I wrote the firmware, trained a soil classifier and built the live dashboard. My [crop recommendation tool](https://github.com/koreem-ahmed/Terra-skiper) ranks 17 crops using seven soil readings. [Mongabay](https://news.mongabay.com/2026/05/egyptian-teens-use-robots-for-smarter-and-more-responsive-way-to-protect-earth/amp/) and CGTN Egypt covered our work.
 
 **[EOCS](https://www.eocs.net/)** · I designed the main website for the Egyptian Olympiad in Computational Science. For the [competition platform](https://github.com/koreem-ahmed/eocs-platform-final), I wrote the [scoreboard](https://github.com/koreem-ahmed/eocs-platform-final/blob/master/src/services/historicalScoreboard.js) that lets organizers see where each team stood at any point in a round.
 
@@ -20,22 +20,24 @@ I’m a Grade 12 student at STEM October in Egypt. I build full-stack web apps a
 
 ### Experience
 
-**EOCS 2026** · A year after competing, I returned as an organizer and examiner. I reviewed applications, supervised an exam room and helped run the judging platform.
+**EOCS 2026** · A year after my team won, I returned as an organizer and classroom examiner for an edition with over 1,600 participants. I reviewed applications, contacted students, supervised an exam room and helped run the live website and judging platform.
 
-**NASA Space Apps, 6th of October** · I co-led the technical team and coordinated 20 mentors who supported over 600 participants.
+**NASA Space Apps, 6th of October** · I co-led the technical team, worked on the judging platform and coordinated 20 mentors who supported over 600 participants online and in person.
 
-**YSJ** · I benchmarked quicksort and merge sort in C++ on arrays of up to a million elements. I plotted the timings and wrote the results section of our paper.
+**Youth Science Journal** · I benchmarked quicksort and merge sort in C++ on arrays of up to a million elements. I plotted the timings and wrote the results section of our paper.
 
 **STEM NOVA** · I co-led the technical team, taught sessions on computational biology and prepared Python lessons for other instructors.
 
-**Hack Club Haven Giza** · I led a game development hackathon for over 60 participants.
+**TelqAI** · Through the Computer Science Club, I helped organize three AI automation cohorts that reached over 300 participants across four countries.
+
+**Hack Club Haven Giza** · I co-organized a local hackathon that introduced participants to game jams and the basics of game development.
 
 ### Results
 
-- 1st nationally, Egyptian Olympiad in Computational Science 2025 · team award in a field of 800 participants
-- Scholar, The Earth Prize 2026 · TerraSkipper was one of 35 teams selected worldwide
-- 1st, IEEE CASS Egypt 2026 · high school track with TerraSkipper
-- 1st, Nile University Undergraduate Research Forum 2026 · Engineering and Applied Science, university track
+- 1st nationally, Egyptian Olympiad in Computational Science 2025 · team award
+- [The Earth Prize 2026 Scholar](https://www.theearthprize.org/scholars) · Our TerraSkipper team ranked first in Egypt and among the top three in Africa.
+- 1st nationally, IEEE Circuits and Systems Society Student Design Competition 2026 · High school track, TerraSkipper
+- 1st, Nile University Undergraduate Research Forum 2026 · College-level engineering track, TerraSkipper. The forum featured over 800 projects.
 - 2nd nationally, Ignited Web Development 2026 · team lead
 - National qualifier, table tennis · advanced through district and governorate tournaments
 
